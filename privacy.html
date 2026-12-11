@@ -43,7 +43,7 @@ footer a:hover{color:var(--sage)}
 </style></head><body><nav><div class="wrap nav-inner"><a href="/" class="brand"><svg class="brand-mark" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><defs><radialGradient id="g" cx="50%" cy="42%" r="65%"><stop offset="0%" stop-color="#1C2A33"/><stop offset="100%" stop-color="#0C1117"/></radialGradient></defs><rect width="40" height="40" rx="11" fill="url(#g)"/><circle cx="20.00" cy="6.50" r="1.15" fill="#6BAF92"/><circle cx="26.75" cy="8.31" r="1.15" fill="#6BAF92"/><circle cx="31.69" cy="13.25" r="1.15" fill="#6BAF92"/><circle cx="33.50" cy="20.00" r="1.15" fill="#6BAF92"/><circle cx="31.69" cy="26.75" r="1.15" fill="#6BAF92"/><circle cx="26.75" cy="31.69" r="1.15" fill="#6BAF92"/><circle cx="20.00" cy="33.50" r="1.15" fill="#6BAF92"/><circle cx="13.25" cy="31.69" r="1.15" fill="#6BAF92"/><circle cx="8.31" cy="26.75" r="1.15" fill="#6BAF92"/><circle cx="6.50" cy="20.00" r="1.15" fill="#6BAF92"/><circle cx="8.31" cy="13.25" r="1.15" fill="#6BAF92"/><circle cx="13.25" cy="8.31" r="1.15" fill="#6BAF92"/><text x="20" y="20.5" font-family="Cormorant Garamond, serif" font-style="italic" font-weight="600" font-size="19" fill="#F2F0EB" text-anchor="middle" dominant-baseline="central">S</text></svg><span class="wordmark">School<span class="sp">Sphere</span></span></a><div class="nav-links"><a href="/">Home</a><a href="/terms">Terms</a></div></div></nav>
   <div class="hero-bar">
     <h1>Privacy Policy</h1>
-    <p>Version 2.50 &middot; Last updated 10 December 2026</p>
+    <p>Version 2.51 &middot; Last updated 11 December 2026</p>
   </div>
 
   <div class="content-wrap">
@@ -229,8 +229,9 @@ footer a:hover{color:var(--sage)}
           <p>Emails we send you (such as a WhatsApp connection code, a family invitation, the evening message if you choose to get it by email, or a reply to your feedback) are delivered through Resend, which receives the recipient email address and the message content. The evening message by email is off unless you turn it on ("Send the evening message by email instead"). Then, at your evening hour, we email you tomorrow's list instead of sending a notification. It holds the same words as the notification, which can include your children's first names. If the email can't be sent, you get the notification as usual. You can turn it off at any time, and we keep only that you turned it on, and when, until you turn it off or delete your account. Resend processes this under its Data Processing Addendum, with the EU Standard Contractual Clauses as amended by the UK Addendum.</p>
         </div>
         <div class="processor-block">
-          <h3>Google Maps Platform (Places) &mdash; location lookup and finding places near you</h3>
+          <h3>Google Maps Platform (Places, Distance Matrix and Static Maps) &mdash; location lookup, travel times, maps and finding places near you</h3>
           <p>When an event has a location, or when someone types a place into a location field, we send that text &mdash; and nothing else about you &mdash; from our servers to Google's Places API, to suggest venues or find an address and map coordinates.</p>
+          <p>If two of your events overlap and you ask SchoolSphere to suggest other times, we may send Google the two events' locations, as they are written in the events, to work out the driving time between them (Distance Matrix). When we show a small map of an event's place, we send Google that place's map coordinates (Static Maps). Nothing else about you or your child is sent.</p>
           <p>If you ask Sphere to find places near you, such as holiday camps, clubs or party venues, we send Google the kind of place and a short activity word or two (for example "gymnastics"), with the location of your child's school. We take out names, email addresses, phone numbers and postcodes first; nothing else about you or your child is sent. We then read the public websites of the places Google returns, to check ages and dates. We keep a record of each search &mdash; what kind of place, the age range, the dates asked about and which places were shown, never names &mdash; for 30 days, to check the results are right.</p>
         </div>
         <div class="processor-block">
@@ -238,12 +239,12 @@ footer a:hover{color:var(--sage)}
           <p>To show local weather for an event, we may send a UK postcode to postcodes.io to convert it to approximate coordinates.</p>
         </div>
         <div class="processor-block">
-          <h3>Open-Meteo &mdash; weather and place lookup</h3>
-          <p>To show weather and to look up place names, we may send location coordinates or a place name to Open-Meteo.</p>
+          <h3>Met Office and Open-Meteo &mdash; weather and place lookup</h3>
+          <p>To show the weather for an event, we send the approximate coordinates of its place to the Met Office's weather service (Met Office DataHub, UK). If the Met Office can't answer, we send the same coordinates to Open-Meteo instead. To look up place names, we may send a place name to Open-Meteo. Nothing else about you or your child is sent.</p>
         </div>
         <div class="processor-block">
-          <h3>Apple, Google and Expo &mdash; push notification delivery</h3>
-          <p>To deliver reminders and alerts, your device push token and the notification text are sent to the relevant push service &mdash; Apple (APNs), Google (FCM), and, in the mobile app, Expo.</p>
+          <h3>Apple, Google, Expo and your web browser &mdash; push notification delivery</h3>
+          <p>To deliver reminders and alerts, your device push token and the notification text are sent to the relevant push service &mdash; Apple (APNs), Google (FCM), and, in the mobile app, Expo. If you turn on notifications in a web browser, your browser's notification address and the notification text are sent to that browser's own push service (for example Google for Chrome, Mozilla for Firefox, Apple for Safari or Microsoft for Edge), which delivers them.</p>
         </div>
         <div class="processor-block">
           <h3>Expo (650 Industries, Inc., USA) &mdash; app updates</h3>
@@ -394,6 +395,10 @@ footer a:hover{color:var(--sage)}
         <p><strong>Other changes.</strong> Anything else is a smaller change: a new feature within a purpose already described here, a clearer explanation, a correction, or a change that protects your information more. For those we update this page and list the change under <strong>What's changed</strong> below, with the date, but don't email you.</p>
         <h3 id="whats-changed">What's changed</h3>
         <p style="font-size:.88rem">Latest first. Previous versions of this policy are available on request by emailing <a href="mailto:privacy@schoolsphere.app">privacy@schoolsphere.app</a>.</p>
+        <p><strong>2.51, 11 December 2026:</strong></p>
+        <ul>
+          <li>Named more of the services we already use: Google for travel times between overlapping events and for small maps, the Met Office for weather, and your web browser's push service for notifications (section 8).</li>
+        </ul>
         <p><strong>2.50, 10 December 2026:</strong></p>
         <ul>
           <li>Files you attach: photos, PDFs and Word documents on your family's events, clubs, childcare and activities; only the account owner and members with full access can see them, not view-only members (section 3).</li>
@@ -423,7 +428,7 @@ footer a:hover{color:var(--sage)}
           <li>Email: <a href="mailto:privacy@schoolsphere.app">privacy@schoolsphere.app</a></li>
           <li>ICO: <a href="https://ico.org.uk">ico.org.uk</a> &middot; 0303 123 1113</li>
         </ul>
-        <p style="margin-top:18px;font-size:.88rem">Version 2.50 &middot; Last updated 10 December 2026 &middot; SchoolSphere Ltd, England and Wales</p>
+        <p style="margin-top:18px;font-size:.88rem">Version 2.51 &middot; Last updated 11 December 2026 &middot; SchoolSphere Ltd, England and Wales</p>
       </div>
 
     </div>
